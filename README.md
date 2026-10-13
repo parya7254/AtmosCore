@@ -6,7 +6,7 @@ AtmosCore is a smart ESP32-powered weather monitor! It consists of two modules t
 |Features|Model|
 |-|-|
 |Processor|ESPRESSIF ESP32-WROOM-32D-N8|
-|Power Supply|Li-ion Battery (may change in future), chargeable by Solar Panel and by USB-C|
+|Power Supply|Li-po Battery (may change in future), chargeable by Solar Panel and by USB-C|
 |Communication/Data Transfer|ESP-now|
 |LDO|TPS63020DSJR buck boost|
 |Battery Charger|TP4056|
