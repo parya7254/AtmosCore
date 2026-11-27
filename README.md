@@ -6,7 +6,7 @@ AtmosCore is a smart ESP32-powered weather monitor! It consists of two modules t
 |Features|Model|
 |-|-|
 |Processor|ESPRESSIF ESP32-WROOM-32D-N8|
-|Power Supply|Li-ion Battery (may change in future), chargeable by Solar Panel and by USB-C|
+|Power Supply|Li-po Battery (may change in future), chargeable by Solar Panel and by USB-C|
 |Communication/Data Transfer|ESP-now|
 |LDO|TPS63020DSJR buck boost|
 |Battery Charger|TP4056|
@@ -27,5 +27,15 @@ AtmosCore is a smart ESP32-powered weather monitor! It consists of two modules t
 <img width="2160" height="1646" alt="3D_AtmosCore-Indoor-PCB_2026-10-05" src="https://github.com/user-attachments/assets/c8fb4547-3d68-454d-ba96-20ed0a6332b1" />
 <img width="1246" height="840" alt="image" src="https://github.com/user-attachments/assets/f52a9381-8416-429b-84fb-7d9b82c2fd2a" />
 
+## How to flash!
 
-## Note: This project was made with AI tools assistance!
+- plug your board using a usb-c cable
+- hold the boot button down, press and release the reset button (whilc holding boot), then release boot!
+- in arduino -> tools -> board -> esp32 -> esp32s3 dev module
+- from usb-mode, select Hardware CDC and JTAG
+- then enable usb cdc on boot
+- click upload code (Arduino)
+  
+Do this for both the outdoor and indoor modules
+
+## Note: This project was made with AI for researching stuff!
