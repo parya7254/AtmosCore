@@ -40,7 +40,7 @@ Do this for both the outdoor and indoor modules
 
 # BOM
 These are all the parts needed to assemble both modules!!
-| No. | Quantity | Comment | Designator | Footprint | Value | Manufacturer Part | Manufacturer | Supplier Part | Supplier | LCSC Price | JLCPCB Price | Link |
+| No. | Quantity | Comment | Designator | Footprint | Value | Manufacturer Part | Manufacturer | Supplier Part | Supplier | LCSC Price | JLCPCB Price/Other Source Price | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 5 | 100nF | C1,C2,C3,C12,C13 | C0603 | 100nF | CC0603JRX7R9BB104 | YAGEO(国巨) | C91183 | LCSC |  | 0.0032 | https://www.lcsc.com/product-detail/C91183.html |
 | 2 | 2 | 10uF | C4,C8 | C0805 | 10uF | CL21A106KAYNNNE | SAMSUNG(三星) | C15850 | LCSC |  | 0.0098 | https://www.lcsc.com/product-detail/C15850.html |
