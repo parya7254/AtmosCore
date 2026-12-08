@@ -103,7 +103,11 @@ These are all the parts needed to assemble both modules!!
 | 59 | 1 | MC-403L68-Z20 | USB1 | USB-C-SMD_MC-403L68-Z20 |  | MC-403L68-Z20 | HANBO(汉博) | C47326497 | LCSC |  | 0.0105 | https://www.lcsc.com/product-detail/C47326497.html |
 | 60 | 10 (2 PCBs MOQ 5) | PCBs | - | - | - | - | JLCPCB | - | JLCPCB | - | $5.68 | https://jlcpcb.com/ |
 | 61 | 2 | 3D Prints | - | - | - | - | Printing Legion | - | Printing Legion | - | $20 |  |
-| 62 |  | Total Cost | - | - | - | - | - | - | - | - | $34.06 | - |
+| 62 | 2 | 2000mAh 3.7v LiPo Batteries | - | - | - | - | - | - | AliExpress | - | $9.97 | https://www.aliexpress.us/item/3256812494637031.html |
+| 63 | 1 | Wire to Barrel Plug 5.5mm OD x 2mm ID | - | - | - | - | - | - | AliExpress | - | $2.07 | https://www.aliexpress.us/item/3256806869607321.html |
+| 64 | 1 | 6V 2W Solar Panel | - | - | - | - | - | - | AliExpress | - | $5.78 | https://www.aliexpress.us/item/3256812551427539.html |
+| 65 | 1 | 2.8 Inch TFT Display ILI9341 | - | - | - | - | - | - | AliExpress | - | $6.33 | https://www.aliexpress.us/item/3256806129218488.html |
+| 66 |  | Total Cost | - | - | - | - | - | - | - | - | $58.21 | - |
 
 
 ## Note: This project was made with AI for researching stuff!
