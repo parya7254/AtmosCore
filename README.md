@@ -31,9 +31,8 @@ AtmosCore is a smart ESP32-powered weather monitor! It consists of two modules t
 
 - plug your board using a usb-c cable
 - hold the boot button down, press and release the reset button (whilc holding boot), then release boot!
-- in arduino -> tools -> board -> esp32 -> esp32s3 dev module
-- from usb-mode, select Hardware CDC and JTAG
-- then enable usb cdc on boot
+- in arduino -> tools -> board -> esp32 -> esp32 dev module
+- select your port under tools -> port (ch340)
 - click upload code (Arduino)
   
 Do this for both the outdoor and indoor modules
